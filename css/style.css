@@ -296,7 +296,13 @@
     opacity: 1;
     padding-bottom: 30px !important;
 }
-
+.list-inline {
+    white-space: nowrap;
+    overflow-x: auto;
+}
+.list-inline li {
+    display: inline-block;
+}
 
 /*** Team ***/
 .team-item img {
