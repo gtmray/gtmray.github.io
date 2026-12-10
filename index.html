@@ -1,532 +1,267 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="utf-8">
-    <title>Rewan Gautam</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="" name="keywords">
-    <meta content="" name="description">
-
-    <!-- Favicon -->
-    <link href="img/favicon.ico" rel="icon">
-
-    <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"> 
-
-    <!-- Icon Font Stylesheet -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
-
-    <!-- Libraries Stylesheet -->
-    <link href="lib/animate/animate.min.css" rel="stylesheet">
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-
-    <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rewan Gautam | Computer Science PhD Student</title>
+    <meta name="description" content="Rewan Gautam is a Computer Science PhD student and Graduate Research Assistant at Georgia State University, researching multimodal learning, solar data mining, and space weather forecasting.">
+    <meta name="theme-color" content="#f7f8fa">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%233c54a0'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='white'%3ER%3C/text%3E%3C/svg%3E">
+    <script src="js/theme.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="navigation container" aria-label="Main navigation">
+            <a class="wordmark" href="#home">Rewan Gautam</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#pubs">Publications</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" hidden>
+                <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
+                <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+                <span data-theme-label>Dark mode</span>
+            </button>
+        </nav>
+    </header>
 
-<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="51">
-    <!-- Spinner Start -->
-    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
-            <span class="sr-only">Loading...</span>
-        </div>
-    </div>
-    <!-- Spinner End -->
-
-
-    <!-- Navbar Start -->
-    <nav class="navbar navbar-expand-lg bg-white navbar-light fixed-top shadow py-lg-0 px-4 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
-        <a href="index.html" class="navbar-brand d-block d-lg-none">
-            <h1 class="text-primary fw-bold m-0">Rewan Gautam</h1>
-        </a>
-        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse justify-content-between py-4 py-lg-0" id="navbarCollapse">
-            <div class="navbar-nav ms-auto py-0">
-                <a href="#home" class="nav-item nav-link active">Home</a>
-                <a href="#about" class="nav-item nav-link">About</a>
-                <a href="#skill" class="nav-item nav-link">Skills</a>
-            </div>
-            <a href="index.html" class="navbar-brand bg-secondary py-3 px-4 mx-3 d-none d-lg-block">
-                <h1 class="text-primary fw-bold m-0">Rewan Gautam</h1>
+    <div class="academic-layout container" id="home">
+        <aside class="profile" aria-labelledby="profile-name">
+            <a class="portrait-link" href="img/profile.png" aria-label="View photo of Rewan Gautam">
+                <img class="portrait" src="img/profile.png" width="668" height="863" alt="Rewan Gautam" fetchpriority="high">
             </a>
-            <div class="navbar-nav me-auto py-0">
-                <a href="#project" class="nav-item nav-link">Publications</a>
-                <a href="#project" class="nav-item nav-link">Projects</a>
-                <a href="#contact" class="nav-item nav-link">Contact</a>
+            <h1 id="profile-name">Rewan Gautam</h1>
+            <p class="profile-role">Ph.D. Student<br>Graduate Research Assistant</p>
+            <p class="profile-affiliation">Data Mining Lab (DMLab)<br>Georgia State University</p>
+            <p class="profile-location">Atlanta, Georgia, USA</p>
+            <div class="profile-links" aria-label="Academic and professional profiles">
+                <a href="mailto:rgautam4@gsu.edu">Email</a>
+                <a href="https://drive.google.com/file/d/1EkFnH9wjqGl3QjBq8vv7GSWaEvb7Bl2H/view?usp=sharing">Résumé</a>
+                <a href="https://scholar.google.com/citations?user=PgwLib8AAAAJ&amp;hl=en">Google Scholar</a>
+                <a href="https://github.com/gtmray">GitHub</a>
+                <a href="https://www.linkedin.com/in/rewangautam/">LinkedIn</a>
             </div>
-        </div>
-    </nav>
-    <!-- Navbar End -->
+            <div class="interests">
+                <h2>Research interests</h2>
+                <ul class="tag-list">
+                    <li>Machine learning</li>
+                    <li>Deep learning</li>
+                    <li>Multimodal learning</li>
+                    <li>Space weather forecasting</li>
+                    <li>Solar data mining</li>
+                    <li>Computer vision</li>
+                </ul>
+            </div>
+        </aside>
 
+        <main id="main" class="academic-content">
+            <section class="section about-section" id="about" aria-labelledby="about-title">
+                <h2 class="section-title" id="about-title">About</h2>
+                <p>I am a first-year Ph.D. student in Computer Science at <strong>Georgia State University</strong>, where I work as a Graduate Research Assistant in the <strong>Data Mining Lab (DMLab)</strong>, advised by <strong>Dr. Berkay Aydin</strong>.</p>
+                <p>My research focuses on machine learning for <strong>space weather forecasting</strong>. I bring together multimodal deep learning, computer vision, and solar data mining to understand solar active regions and predict solar flares.</p>
+                <p>I am currently working on <a href="#clog-title">CLoG</a>, a framework that combines local and global solar observations for flare forecasting, and <a href="#tracker-title">AR Tracker</a>, a framework for tracking solar active regions and analyzing their lineage over time.</p>
+                <p> Before starting my Ph.D., I worked as an AI Research Engineer at
+    <strong>Leapfrog Technology</strong> on SecondLook Health, a US healthcare
+    project, developing HIPAA-compliant AI solutions for clinical document
+    intelligence and workflow automation using LLMs, VLMs, and domain-specific
+    model fine-tuning. Previously, I worked as a Machine Learning Engineer at
+    <strong>GritFeat Solutions</strong>, developing and deploying AI solutions
+    across agentic AI, NLP, computer vision, and generative AI.</p>
+            </section>
 
-    <!-- Header Start -->
-    <div class="container-fluid bg-light my-6 mt-0" id="home">
-        <div class="container">
-            <div class="row g-5 align-items-center">
-                <div class="col-lg-6 py-6 pb-0 pt-lg-0">
-                    <h3 class="text-primary mb-3">I'm</h3>
-                    <h1 class="display-3 mb-3">Rewan Gautam</h1>
-                    <h2 class="typed-text-output d-inline"></h2>
-                    <div class="typed-text d-none">Machine Learning Engineer</div>
-                    <div class="d-flex align-items-center pt-5">
-                        <a href="https://drive.google.com/file/d/1-WiD_jbQl8czajjx6UxNBByYwQ0PbHuB/view" class="btn btn-primary py-3 px-4 me-5">View Resume</a>
+            <section class="section" id="news" aria-labelledby="news-title">
+                <h2 class="section-title" id="news-title">News</h2>
+                <ul class="news-list">
+                    <li>
+                        <time datetime="2026-08">Aug 2026</time>
+                        <p>Started my <strong>Ph.D. in Computer Science at Georgia State University</strong> and joined DMLab as a Graduate Research Assistant, advised by Dr. Berkay Aydin.</p>
+                    </li>
+                    <li>
+                        <time datetime="2026-07">Jul 2026</time>
+                        <p>Concluded my AI/ML role at <strong>Leapfrog Technology</strong>, working on medical document segmentation for the SecondLook Health project.</p>
+                    </li>
+                    <li>
+                        <time datetime="2025-06">Jun 2025</time>
+                        <p>Joined <strong>Leapfrog Technology</strong> to work on AI/ML research for SecondLook Health, a US healthcare project.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="section" id="research" aria-labelledby="research-title">
+                <h2 class="section-title" id="research-title">Research</h2>
+                <article class="research-project" aria-labelledby="clog-title">
+                    <figure class="project-figure">
+                        <a class="figure-link" href="img/clog/CLOG.png" data-image-preview aria-label="Enlarge the CLoG framework diagram">
+                            <img src="img/clog/CLOG.png" width="2282" height="1228" alt="CLoG overview: full-disk magnetograms, active-region patches, and contextual features are fused for solar flare prediction." loading="lazy">
+                            <span class="figure-action">View diagram</span>
+                        </a>
+                        <figcaption>Local–global fusion</figcaption>
+                    </figure>
+                    <div class="project-copy">
+                        <h3 id="clog-title">CLoG: Contextual Local–Global Fusion</h3>
+                        <p>A multimodal deep learning framework for solar flare forecasting that integrates active-region magnetograms, full-disk solar observations, and physics-informed contextual features.</p>
+                        <p>Context-aware cross-attention captures local–global interactions to jointly predict the probability of <strong>M-class or stronger solar flares within the next 24 hours</strong> at both active-region and full-disk levels.</p>
                     </div>
+                    <figure class="project-figure wide-figure solar-flare-figure">
+                        <a class="figure-link" href="img/clog/solar_flares.png" data-image-preview aria-label="Enlarge the solar flare illustration">
+                            <img src="img/clog/solar_flares.png" width="2448" height="1164" alt="Illustration of magnetic energy buildup in a solar active region, magnetic reconnection and a solar flare, and radiation reaching Earth." loading="lazy">
+                            <span class="figure-action">View solar flare illustration</span>
+                        </a>
+                        <figcaption>Solar flare formation and space weather impacts: the forecasting context for CLoG.</figcaption>
+                    </figure>
+                </article>
+                <article class="research-project tracker-project" aria-labelledby="tracker-title">
+                    <div class="project-copy">
+                        <h3 id="tracker-title">AR Tracker</h3>
+                        <p class="project-subtitle">Vector-Based Spatiotemporal Tracking and Lineage Analysis of Solar Active Regions</p>
+                        <p>A framework that combines magnetic-field segmentation, vector-based spatial representation, solar differential rotation, and Integer Linear Programming (ILP) to maintain region identities across the visible solar disk.</p>
+                        <p>Models region evolution through <strong>continuation, splitting, merging, appearance, and disappearance</strong>.</p>
+                        <div class="resource-links">
+                            <a href="https://github.com/gtmray/ar-tracker">Code</a>
+                            <a href="img/ar-tracker/conference_merge.pdf">Project PDF</a>
+                        </div>
+                    </div>
+                    <figure class="project-figure tracker-figure">
+                        <a class="figure-link" href="img/ar-tracker/tracks_000565_000719.gif" data-image-preview aria-label="Enlarge the solar active-region tracking animation">
+                            <img src="img/ar-tracker/tracks_000565_000719.gif" width="640" height="640" alt="Animated visualization of tracked solar active regions and their identities across the visible solar disk." loading="lazy">
+                            <span class="figure-action">View animation</span>
+                        </a>
+                        <figcaption>Active-region tracking</figcaption>
+                    </figure>
+                    <figure class="project-figure wide-figure lineage-figure">
+                        <a class="figure-link" href="img/ar-tracker/merge.png" data-image-preview aria-label="Enlarge the active-region merging and lineage analysis figure">
+                            <img src="img/ar-tracker/merge.png" width="2748" height="1436" alt="Solar magnetograms across five time steps, tracked footprint areas, and a component lineage graph showing active regions splitting and merging." loading="lazy">
+                            <span class="figure-action">View lineage analysis</span>
+                        </a>
+                        <figcaption>Example of active-region merging and splitting, with footprint area evolution and component lineage.</figcaption>
+                    </figure>
+                </article>
+            </section>
+
+            <section class="section" id="pubs" aria-labelledby="publications-title">
+                <span class="anchor-alias" id="publications" aria-hidden="true"></span>
+                <div class="section-heading">
+                    <h2 class="section-title" id="publications-title">Publications</h2>
+                    <a href="https://scholar.google.com/citations?user=PgwLib8AAAAJ&amp;hl=en">Google Scholar</a>
                 </div>
-                <div class="col-lg-6">
-                    <img class="img-fluid" src="img/profile.png" alt="">
+                <div class="publication-list">
+                    <article class="publication">
+                        <p class="publication-venue">IOE Graduate Conference<br><time datetime="2023-04">April 2023</time></p>
+                        <h3><a href="https://www.researchgate.net/publication/374414255_Audio_Classifier_for_Automatic_Identification_of_Endangered_Bird_Species_of_Nepal">Audio Classifier for Automatic Identification of Endangered Bird Species of Nepal</a></h3>
+                        <p>Audio-based bird species identification for biodiversity monitoring, using Mel-spectrograms, MFCC features, and EfficientNet.</p>
+                        <div class="resource-links">
+                            <a href="https://www.researchgate.net/publication/374414255_Audio_Classifier_for_Automatic_Identification_of_Endangered_Bird_Species_of_Nepal">Paper</a>
+                            <a href="https://github.com/gtmray/Samrakshyan">Code</a>
+                        </div>
+                    </article>
+                    <article class="publication">
+                        <p class="publication-venue">KEC Journal of Science and Engineering<br><time datetime="2023-05-01">May 1, 2023</time></p>
+                        <h3><a href="https://www.nepjol.info/index.php/kjse/article/view/60513/45214">Cricket Shots Analysis using AI</a></h3>
+                        <p>Applied computer vision for cricket shot analysis. Presented at the OKRP Conference in Kathmandu in <time datetime="2022">2022</time> and subsequently published in KEC Journal of Science and Engineering.</p>
+                        <div class="resource-links">
+                            <a href="https://www.nepjol.info/index.php/kjse/article/view/60513/45214">Paper</a>
+                            <a href="https://github.com/gtmray/cricket-shots">Code</a>
+                        </div>
+                    </article>
                 </div>
-            </div>
-        </div>
+            </section>
+
+            <section class="section" id="experience" aria-labelledby="experience-title">
+                <h2 class="section-title" id="experience-title">Experience</h2>
+                <div class="timeline">
+                    <article class="timeline-entry">
+                        <p class="entry-date"><time datetime="2026-08">Aug 2026</time> – Present</p>
+                        <h3>Graduate Research Assistant</h3>
+                        <p class="entry-organization">Data Mining Lab<br>Georgia State University</p>
+                        <p>Research in multimodal learning, solar data mining, and space weather forecasting under the supervision of Dr. Berkay Aydin.</p>
+                    </article>
+                    <article class="timeline-entry">
+                        <p class="entry-date"><time datetime="2025-06">Jun 2025</time> – <time datetime="2026-07">Jul 2026</time></p>
+                        <h3>AI/ML Researcher</h3>
+                        <p class="entry-organization">Leapfrog Technology<br>SecondLook Health project</p>
+                        <p>Developed HIPAA-compliant AI solutions for US healthcare, leveraging LLMs, VLMs, domain-specific model fine-tuning, document intelligence, and cloud infrastructure to automate clinical workflows.</p>
+                        <p>Fine-tuned domain-adapted language models, including <strong>ModernBERT</strong>, for medical document segmentation, information extraction, and structured clinical analysis, automating tasks previously handled manually by medical consultants.</p>
+                    </article>
+                    <article class="timeline-entry">
+                        <p class="entry-date"><time datetime="2023-05">May 2023</time> – <time datetime="2025-06">Jun 2025</time></p>
+                        <h3>Machine Learning Engineer</h3>
+                        <p class="entry-organization">GritFeat Solutions</p>
+                        <p>Developed and deployed scalable AI/ML solutions spanning agentic AI, LLMs, computer vision, NLP, healthcare automation, and cloud infrastructure while mentoring junior engineers and interns.</p>
+                    </article>
+                    <article class="timeline-entry">
+                        <p class="entry-date"><time datetime="2022-03">March 2022</time> – <time datetime="2023-05">May 2023</time></p>
+                        <h3>AI Fellow</h3>
+                        <p class="entry-organization">Fusemachines</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="education" aria-labelledby="education-title">
+                <h2 class="section-title" id="education-title">Education</h2>
+                <div class="timeline">
+                    <article class="timeline-entry">
+                        <p class="entry-date"><time datetime="2026-08">Aug 2026</time> – Present</p>
+                        <h3>Ph.D. in Computer Science</h3>
+                        <p class="entry-organization">Georgia State University<br>Atlanta, USA</p>
+                    </article>
+                    <article class="timeline-entry">
+                        <p class="entry-date"><time datetime="2018-12">Dec 2018</time> – <time datetime="2023-04">Apr 2023</time></p>
+                        <h3>Bachelor’s in Electronics, Communication and Information Engineering</h3>
+                        <p class="entry-organization">Institute of Engineering, Thapathali Campus<br>Tribhuvan University, Kathmandu, Nepal</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section" id="awards" aria-labelledby="awards-title">
+                <h2 class="section-title" id="awards-title">Awards &amp; Recognition</h2>
+                <ul class="awards-list">
+                    <li><strong>Second runner-up</strong>, Docsumo Data Rush.</li>
+                    <li><strong>Top-three project recognition</strong> for my undergraduate final-year project.</li>
+                </ul>
+            </section>
+
+            <section class="section" id="community" aria-labelledby="community-title">
+                <h2 class="section-title" id="community-title">Community &amp; Service</h2>
+                <div class="timeline">
+                    <article class="timeline-entry">
+                        <h3>TENSOR</h3>
+                        <p class="entry-organization">Co-founder &amp; Coordinator</p>
+                        <p>Organized community workshops and talk programs.</p>
+                    </article>
+                    <article class="timeline-entry">
+                        <h3>PDSC</h3>
+                        <p class="entry-organization">Member</p>
+                        <p>Organized data science workshops and events.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+                <h2 class="section-title" id="contact-title">Contact</h2>
+                <p>I welcome conversations about multimodal learning, solar data mining, and space weather research.</p>
+                <p><a href="mailto:rgautam4@gsu.edu">rgautam4@gsu.edu</a><br>Department of Computer Science, Georgia State University<br>Atlanta, Georgia, USA</p>
+            </section>
+        </main>
     </div>
-    <!-- Header End -->
 
-    <!-- About Start -->
-    <div class="container-xxl py-6" id="about">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="d-flex align-items-center mb-5">
-                        <div class="years flex-shrink-0 text-center me-4">
-                            <h1 class="display-1 mb-0">2+</h1>
-                            <h5 class="mb-0">Years</h5>
-                        </div>
-                        <h3 class="lh-base mb-0">of working experience as a machine learning engineer</h3>
-                    </div>
-                    <p class="mb-4">Research-driven professional with 2+ years of hands-on experience in machine learning, specializing in Natural
-Language Processing (NLP) and Computer Vision (CV). Skilled in leveraging large language models to solve complex
-challenges and develop innovative agentic systems. Actively seeking opportunities to contribute to cutting-edge research
-in AI and machine learning.</p>
-                    <p class="mb-3"><i class="far fa-check-circle text-primary me-3"></i>Natural Language Processing</p>
-                    <p class="mb-3"><i class="far fa-check-circle text-primary me-3"></i>Computer Vision</p>
-                    <p class="mb-3"><i class="far fa-check-circle text-primary me-3"></i>Large Language Models (LLM)</p>
-                    <a class="btn btn-primary py-3 px-5 mt-3" href="">Read More</a>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="row g-3 mb-4">
-                        <div class="col-sm-6">
-                            <img class="img-fluid rounded" src="img/about-1.jpg" alt="">
-                        </div>
-                        <div class="col-sm-6">
-                            <img class="img-fluid rounded" src="img/about-2.jpg" alt="">
-                        </div>
-                    </div>
-                    <div class="d-flex align-items-center mb-3">
-                        <h5 class="border-end pe-3 me-3 mb-0">Forever Learner</h5>
-                    </div>
-                    <p class="mb-4">Consistently eager to learn and adapt in this rapidly evolving era of AI.</p>
-                    <div class="d-flex align-items-center mb-3">
-                        <h5 class="border-end pe-3 me-3 mb-0">Proactive Individual</h5>
-                    </div>
-                    <p class="mb-0">Possess a professional demeanor and have a comprehensive understanding of my field.</p>
-                </div>
-            </div>
+    <footer class="site-footer container">
+        <p>© <span id="copyright-year">2026</span> Rewan Gautam</p>
+        <a href="#home">Back to top</a>
+    </footer>
+
+    <dialog class="image-preview" aria-labelledby="preview-caption">
+        <div class="preview-toolbar">
+            <p id="preview-caption"></p>
+            <form method="dialog"><button class="preview-close" aria-label="Close image preview" autofocus>Close <span aria-hidden="true">×</span></button></form>
         </div>
-    </div>
-    <!-- About End -->
-
-
-    <!-- Expertise Start -->
-    <div class="container-xxl py-6 pb-5" id="skill">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <h1 class="display-5 mb-5">Skills & Experience</h1>
-                    <h3 class="mb-4">My Skills</h3>
-                    <div class="row align-items-center">
-                        <div class="col-md-6">
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">Python</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-primary" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">TensorFlow</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">PyTorch</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">AWS</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-6">
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">Scikit-Learn</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">OpenCV</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-dark" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">LangChain</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-info" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                            <div class="skill mb-4">
-                                <div class="d-flex justify-content-between">
-                                    <h6 class="font-weight-bold">Docker</h6>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <ul class="nav nav-pills rounded border border-2 border-primary mb-5">
-                        <li class="nav-item w-50">
-                            <button class="nav-link w-100 py-3 fs-5 active" data-bs-toggle="pill" href="#tab-1">Experience</button>
-                        </li>
-                        <li class="nav-item w-50">
-                            <button class="nav-link w-100 py-3 fs-5" data-bs-toggle="pill" href="#tab-2">Education</button>
-                        </li>
-                    </ul>
-                    <div class="tab-content">
-                        <div id="tab-1" class="tab-pane fade show p-0 active">
-                            <div class="row gy-5 gx-4">
-                                <div class="col-sm-6">
-                                    <h5>ML Engineer</h5>
-                                    <hr class="text-primary my-2">
-                                    <p class="text-primary mb-1">2023 May - 2025 June</p>
-                                    <h6 class="mb-0">GritFeat Solutions</h6>
-                                </div>
-                                <div class="col-sm-6">
-                                    <h5>Software Engineer - AI</h5>
-                                    <hr class="text-primary my-2">
-                                    <p class="text-primary mb-1">2025 June - Present</p>
-                                    <h6 class="mb-0">Leapfrog Technology</h6>
-                                </div>
-                            </div>
-                        </div>
-                        <div id="tab-2" class="tab-pane fade show p-0">
-                            <div class="row gy-5 gx-4">
-                                <div class="col-sm-6">
-                                    <h5>Bachelor’s in Electronics, Communication and Information Engineering</h5>
-                                    <hr class="text-primary my-2">
-                                    <p class="text-primary mb-1">Dec 2018 - April 2023</p>
-                                    <h6 class="mb-0">Tribhuwan University, Institute of Engineering</h6>
-                                </div>
-                                <div class="col-sm-6">
-                                    <h5>High School Science</h5>
-                                    <hr class="text-primary my-2">
-                                    <p class="text-primary mb-1">2016 - 2018</p>
-                                    <h6 class="mb-0">Vishwa Adarsha HSS and College</h6>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Expertise End -->
-
-    <!-- Publications Start -->
-    <div class="container-fluid bg-light my-5 py-6" id="service">
-        <div class="container">
-            <div class="row g-5 mb-5 wow fadeInUp" data-wow-delay="0.1s">
-                <div class="col-lg-6">
-                    <h1 class="display-5 mb-0">My Publications</h1>
-                </div>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="service-item d-flex flex-column flex-sm-row bg-white rounded h-100 p-4 p-lg-5">
-                        <div class="bg-icon flex-shrink-0 mb-3">
-                            <i class="fa fa-crop-alt fa-2x text-dark"></i>
-                        </div>
-                        <div class="ms-sm-4">
-                            <h4 class="mb-3">Audio Classifier for Automatic Identification of Endangered Bird Species of Nepal</h4>
-                            <h6 class="mb-3">IOE Graduate Conference</h6>
-                            <span>Published a paper about an AI-based system to classify bird calls from audio data to aid in the conservation of Nepal’s endangered bird species. The model, utilizing Mel-Spectrogram and MFCC for feature extraction and EfficientNet for classification, achieved an F1-Score of 79% for 41 bird species. This work supports biodiversity conservation efforts by enabling effective monitoring of endangered species. <a href="https://www.researchgate.net/publication/374414255_Audio_Classifier_for_Automatic_Identification_of_Endangered_Bird_Species_of_Nepal">Read the paper</a>.</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="service-item d-flex flex-column flex-sm-row bg-white rounded h-100 p-4 p-lg-5">
-                        <div class="bg-icon flex-shrink-0 mb-3">
-                            <i class="fa fa-code-branch fa-2x text-dark"></i>
-                        </div>
-                        <div class="ms-sm-4">
-                            <h4 class="mb-3">Cricket Shots Analysis using AI</h4>
-                            <h6 class="mb-3">KEC Journal of Science and Engineering</h6>
-                            <span>Authored and presented Cricket Shots Analysis using AI at the OKRP Conference in Kathmandu. The paper was later published in KEC Journal, further advancing knowledge in the field of cricket analysis. <a href="https://www.nepjol.info/index.php/kjse/article/view/60513/45214">Read the paper</a>.</span>
-                        </div>
-                    </div>
-                </div>
-                
-            </div>
-        </div>
-    </div>
-    <!-- Service End -->
-
-    <!-- Projects Start -->
-    <div class="container-xxl py-6 pt-5" id="project">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6">
-                    <h1 class="display-5 mb-0">My Projects</h1>
-                </div>
-                <div class="col-lg-12 text-lg-end">
-                    <ul class="list-inline mx-n3 mb-0" id="portfolio-flters">
-                        <li class="mx-3 active" data-filter="*">All Projects</li>
-                        <li class="mx-3" data-filter=".first">संरक्षण: An Endangered Birds Recognition Portal</li>
-                        <li class="mx-3" data-filter=".second">Cricket Shots Analysis</li>
-                        <li class="mx-3" data-filter=".third">The Gurkhas</li>
-                        <li class="mx-3" data-filter=".fourth">Portfolio Management System</li>
-                        <li class="mx-3" data-filter=".fifth">Face Mask Detection</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-            <div class="row g-4 portfolio-container wow fadeInUp" data-wow-delay="0.1s">
-                <div class="col-lg-4 col-md-6 portfolio-item first">
-                    <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/samrakshyan_homepage.png" alt="">
-                        <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/samrakshyan_homepage.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="https://github.com/gtmray/Samrakshyan"><i class="fa fa-link"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item first">
-                    <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/prediction_page.png" alt="">
-                        <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/samrakshyan_homepage.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="https://github.com/gtmray/Samrakshyan"><i class="fa fa-link"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item first">
-                    <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/bird_detail_page.png" alt="">
-                        <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/bird_detail_page.png" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="https://github.com/gtmray/Samrakshyan"><i class="fa fa-link"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item second">
-                    <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/cricket_shots.gif" alt="">
-                        <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/cricket_shots.gif" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="https://github.com/gtmray/cricket-shots"><i class="fa fa-link"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item second">
-                    <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/cricket_shots_scoop.JPG" alt="">
-                        <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/cricket_shots_scoop.JPG" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="https://github.com/gtmray/cricket-shots"><i class="fa fa-link"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item third">
-                    <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/gurkhas.gif" alt="">
-                        <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/gurkhas.gif" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="https://github.com/gtmray/TheGurkhas"><i class="fa fa-link"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item fourth">
-                    <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/portfolio_ms_home.gif" alt="">
-                        <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/portfolio_ms_home.gif" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="https://github.com/gtmray/Portfolio-Management-System/"><i class="fa fa-link"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item fourth">
-                    <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/portfolio_ms_trans.gif" alt="">
-                        <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/portfolio_ms_trans.gif" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="https://github.com/gtmray/Portfolio-Management-System/"><i class="fa fa-link"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item fifth">
-                    <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/face_mask.gif" alt="">
-                        <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/face_mask.gif" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="https://github.com/gtmray/face_mask"><i class="fa fa-link"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-    <!-- Projects End -->
-
-
-    <!-- Contact Start -->
-    <div class="container-xxl pb-5" id="contact">
-        <div class="container py-5">
-            <div class="row g-5 mb-5 wow fadeInUp" data-wow-delay="0.1s">
-                <div class="col-lg-6">
-                    <h1 class="display-5 mb-0">Let's Work Together</h1>
-                </div>
-                <div class="col-lg-6 text-lg-end">
-                    <a class="btn btn-primary py-3 px-5" href="mailto:rewangautam@gmail.com">Say Hello</a>
-                </div>
-            </div>
-            <div class="row g-5">
-                <div class="col-lg-5 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <p class="mb-2">My location:</p>
-                    <h3 class="fw-bold">Kathmandu, Nepal</h3>
-                    <hr class="w-100">
-                    <p class="mb-2">Call me:</p>
-                    <h3 class="fw-bold">+977 9862220667</h3>
-                    <hr class="w-100">
-                    <p class="mb-2">Mail me:</p>
-                    <h3 class="fw-bold">rewangautam@gmail.com</h3>
-                    <hr class="w-100">
-                    <p class="mb-2">Follow me:</p>
-                    <div class="d-flex pt-2">
-                        <a class="btn btn-square btn-primary me-2" href="https://github.com/gtmray"><i class="fab fa-github"></i>
-                        <a class="btn btn-square btn-primary me-2" href="https://facebook.com/rewangautam"><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-square btn-primary me-2" href="https://www.linkedin.com/in/rewangautam/"><i class="fab fa-linkedin-in"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-7 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <p class="mb-4">Contact form</p>
-                    <form action="https://formspree.io/f/mqkrvqwq" method="POST">
-                        <div class="row g-3">
-                            <div class="col-md-6">
-                                <div class="form-floating">
-                                    <input type="text" class="form-control" id="name" name="name" placeholder="Your Name" required>
-                                    <label for="name">Your Name</label>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="form-floating">
-                                    <input type="email" class="form-control" id="email" name="email" placeholder="Your Email" required>
-                                    <label for="email">Your Email</label>
-                                </div>
-                            </div>
-                            <div class="col-12">
-                                <div class="form-floating">
-                                    <input type="text" class="form-control" id="subject" name="subject" placeholder="Subject" required>
-                                    <label for="subject">Subject</label>
-                                </div>
-                            </div>
-                            <div class="col-12">
-                                <div class="form-floating">
-                                    <textarea class="form-control" placeholder="Leave a message here" id="message" name="message" style="height: 100px" required></textarea>
-                                    <label for="message">Message</label>
-                                </div>
-                            </div>
-                            <div class="col-12">
-                                <button class="btn btn-primary py-3 px-5" type="submit">Send Message</button>
-                            </div>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Contact End -->
-
-
-    <!-- Map Start -->
-    <div class="container-xxl pt-5 px-0 wow fadeInUp" data-wow-delay="0.1s">
-        <div class="container-xxl pt-5 px-0">
-            <div class="bg-dark">
-                <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14133.189972774993!2d85.33402184679792!3d27.677198771778055!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb19f2804a02bf%3A0x85468199859b2d8d!2sKoteshwor%2C%20Kathmandu%2044600!5e0!3m2!1sen!2snp!4v1717258553061!5m2!1sen!2snp"
-                frameborder="0" style="width: 100%; height: 450px; border:0;" allowfullscreen="" aria-hidden="false"
-                tabindex="0"></iframe>
-            </div>
-        </div>
-    </div>
-    <!-- Map End -->
-
-
-    <!-- Copyright Start -->
-    <div class="container-fluid bg-dark text-white py-4">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                        &copy; <a class="border-bottom text-secondary" href="#">Rewan Gautam</a>, All Right Reserved.
-                    </div>
-                    <div class="col-md-6 text-center text-md-end">
-                        Design Credits: <a class="border-bottom text-secondary" href="https://htmlcodex.com">HTML Codex</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Copyright End -->
-
-
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
-
-
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/wow/wow.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/typed/typed.min.js"></script>
-    <script src="lib/counterup/counterup.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/isotope/isotope.pkgd.min.js"></script>
-    <script src="lib/lightbox/js/lightbox.min.js"></script>
-
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+        <img id="preview-image" src="img/clog/CLOG.png" alt="" loading="lazy">
+    </dialog>
 </body>
-
 </html>
